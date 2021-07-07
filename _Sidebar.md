@@ -51,6 +51,6 @@
    - [TargetTetheredPlayers](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#targettetheredplayers)
    - [TargetPlayersInsideAoe](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#targetplayersinsideaoe)
    - [UnionTargetingSchemes](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#uniontargetingschemes)
-- [Pseudo-random Targeting](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#pseudorandomtargeting)
+- [Pseudo-random Targeting](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#pseudo-random-targeting)
    - [TargetSpecificPlayerIds](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#targetspecificplayerids)
    - [TargetSpecificPlayerIdsByClass](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#targetspecificplayeridsbyclass)
