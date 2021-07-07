@@ -54,7 +54,7 @@ This event will spawn a mechanic at some position and rotation.
 
 ### SpawnTargetedEvents
 
-This event takes a [*targeting scheme*](TargetingScheme.md) and will spawn a copy of the mechanic for each player returned by the targeting scheme.
+This event takes a [*targeting scheme*](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes) and will spawn a copy of the mechanic for each player returned by the targeting scheme.
 
 | Property Name | Default Value | Description |
 | --- | --- | --- |
@@ -249,7 +249,7 @@ Refreshes the internal random ids for a specific mechanic pool.
 
 ### ReshufflePlayerIds
 
-Refreshes the internal random ids for all players [(more info)](TargetingScheme.md#pseudorandomtargeting).
+Refreshes the internal random ids for all players [(more info)](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#pseudo-random-targeting).
 
 (This event does not have any properties.)
 
