@@ -87,18 +87,18 @@ Here, the `"MechanicName1"`, etc will be used as a reference to these mechanics 
 
 ### Mechanic Properties
 
-Almost everything about a specific mechanic is defined in the mechanic properties(the AOE shape, the amount of damage it does, whether it spawns other mechanics, etc). Here is a list of all available properties:
+Almost everything about a specific mechanic is defined in the mechanic properties (the AOE shape, the amount of damage it does, whether it spawns other mechanics, etc). Here is a list of all available properties:
 | Property Name | Default Value | Description |
 | --- | --- | --- |
 | `isTargeted` | `false` |True if you want the mechanic to "follow" its target player. |
 | `followSpeed`| `0` | The speed at which to follow the player. A mechanic with a `followSpeed` of 0 but has `isTargeted` set to true will aim itself at the player, but won't move towards the player. |
 | `collisionShape` | N/A | Either `"Round"` or `"Rectangle"`. Used in conjunction with `collisionShapeParams`. |
-| `collisionShapeParams` | N/A | Used to define the size/etc of the AOE (see the [collision shape](#CollisionShape) section below for more details). |
+| `collisionShapeParams` | N/A | Used to define the size/etc of the AOE (see the [collision shape](#collision-shape) section below for more details). |
 | `colorHtml` | N/A | A hex color in the following form: `#rrggbb` or `#rrggbbaa`. |
 | `visible` | `true` | Should the AOE indicator be visible or not? (Setting this to false is useful for "dummy" mechanics that are only used to spawn other mechanics.) |
 | `persistentTickInterval` | `0` | If the AOE is a persistent mechanic (puddle, etc), this is the rate at which the `persistentMechanic` is activated. |
 | `persistentActivationDelay` | `0` | The number of seconds to wait before starting the persistent mechanic. |
-| `mechanic` | `null` | The mechanic event for this mechanic to do once (apply damage, spawn other mechanics, etc). See [Mechanic Events](MechanicEvents.md) for more details. |
+| `mechanic` | `null` | The mechanic event for this mechanic to do once (apply damage, spawn other mechanics, etc). See [Mechanic Events](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Mechanic-Events) for more details. |
 | `persistentMechanic` | `null` | The mechanic event that will be done every `persistentTickInterval` seconds. |
 | `mechanicTag` | `null` | An optional mechanic tag, mainly used for clearing all mechanics with a certain tag once an event is reached (boss hp, phase transition, etc). |
 
