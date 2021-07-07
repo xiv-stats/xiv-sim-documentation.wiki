@@ -3,7 +3,7 @@
 - [Reference Mechanic Properties](https://github.com/xiv-stats/xiv-sim-documentation/wiki#reference-mechanic-properties-)
    - [Mechanic Properties](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-properties-)
    - [Mechanic Lifetime](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-lifetime-)
-   - [Collision Shapes](https://github.com/xiv-stats/xiv-sim-documentation/wiki#collision-shape-)
+   - [Collision Shape](https://github.com/xiv-stats/xiv-sim-documentation/wiki#collision-shape-)
 
 # [Mechanic Events](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Mechanic-Events)
 - [Spawning Objects](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Mechanic-Events#spawning-objects)
