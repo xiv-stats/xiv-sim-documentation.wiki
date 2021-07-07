@@ -3,15 +3,15 @@
 > **NOTE 2:** *This documentation is still a WIP, with many parts not complete. In addition, because the simulator is still in development, parts of the documentation may change as more features get added.*
 
 ### Table of Contents  
-1. [Mechanic File Structure](#MechanicFileStructure)
-2. [Reference Mechanic Properties](#ReferenceMechanicProperties)
-   - [Mechanic Properties](#MechanicProperties)
-   - [Mechanic Lifetime](#MechanicLifetime)
-   - [Collision Shape](#CollisionShape)
+- [Mechanic File Structure](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-file-structure)  
+- [Reference Mechanic Properties](https://github.com/xiv-stats/xiv-sim-documentation/wiki#reference-mechanic-properties)
+   - [Mechanic Properties](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-properties)
+   - [Mechanic Lifetime](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-lifetime)
+   - [Collision Shape](https://github.com/xiv-stats/xiv-sim-documentation/wiki#collision-shape)
 
 
 
-## Mechanic File Structure <a name="MechanicFileStructure"/>
+## Mechanic File Structure
 
 The basic mechanic file structure is as follows:
 ```javascript
@@ -57,7 +57,7 @@ data.ToString();
 
 ```
 
-## Reference Mechanic Properties <a name="ReferenceMechanicProperties"/>
+## Reference Mechanic Properties
 
 The `referenceMechanicProperties` is a json object of the following form:
 
@@ -85,7 +85,7 @@ data.referenceMechanicProperties["MechanicName3"] = new MechanicProperties();
 
 Here, the `"MechanicName1"`, etc will be used as a reference to these mechanics from elsewhere in the mechanic file. This name will not be displayed in the simulator.
 
-### Mechanic Properties <a name="MechanicProperties"/>
+### Mechanic Properties
 
 Almost everything about a specific mechanic is defined in the mechanic properties(the AOE shape, the amount of damage it does, whether it spawns other mechanics, etc). Here is a list of all available properties:
 | Property Name | Default Value | Description |
@@ -106,7 +106,7 @@ Many of these properties can be omitted from the mechanic definition if they won
 
 In addition, for the properties with default values listed in the above table, they will take on those values if not specified explicitly. For example, you don't need to explicitly set `visible` to true for every AOE that you want to have visible, since the default is true.
 
-### Mechanic Lifetime <a name="MechanicLifetime">
+### Mechanic Lifetime
 
 Upon spawning, every mechanic will proceed with the following logic:
 
@@ -115,7 +115,7 @@ Upon spawning, every mechanic will proceed with the following logic:
    - If the mechanic is destroyed before the activation delay, then the persistent mechanic will not execute.
    - If the `persistentMechanic` is defined and the `mechanic` is not defined, then the mechanic will execute the persistent mechanic as described, and it will not destroy itself. (These can still be destroyed externally by events from other mechanics.)
   
-### Collision Shape <a name="CollisionShape">
+### Collision Shape
 
 The `collisionShapeParams` is a collection of 4 numbers `(x,y,z,w)` that are used to define certain properties of the AOE, like radius for round AOEs or length for rectangle AOEs.
 
