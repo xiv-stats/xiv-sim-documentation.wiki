@@ -1,6 +1,6 @@
 Mechanic events are various things that a mechanic can do. This can range from damaging players inside an AOE, to spawning more mechanics, to making bosses move to a certain location, etc.
 
-### Contents  
+### Table of Contents  
 1. [Spawning Objects](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Mechanic-Events#spawning-objects)
    - [SpawnMechanicEvent](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Mechanic-Events#spawnmechanicevent)
    - [SpawnTargetedEvents](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Mechanic-Events#spawntargetedevents)
