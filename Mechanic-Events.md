@@ -271,4 +271,10 @@ A convenience event for executing a random subset of events in a specific mechan
 # Apply Damage/Debuffs/etc
 
 
+### ApplyEffectToPlayers
+
+---
+### ApplyEffectToTargetOnly
+
+---
 # Enemy Controls
