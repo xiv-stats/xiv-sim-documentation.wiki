@@ -14,7 +14,7 @@ A **targeting scheme** is a way of specifying a list of players. For example, yo
    - [TargetTetheredPlayers](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#targettetheredplayers)
    - [TargetPlayersInsideAoe](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#targetplayersinsideaoe)
    - [UnionTargetingSchemes](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#uniontargetingschemes)
-4. [Pseudo-random Targeting](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#pseudorandomtargeting)
+4. [Pseudo-random Targeting](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#pseudo-random-targeting)
    - [TargetSpecificPlayerIds](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#targetspecificplayerids)
    - [TargetSpecificPlayerIdsByClass](https://github.com/xiv-stats/xiv-sim-documentation/wiki/Targeting-Schemes#targetspecificplayeridsbyclass)
 
