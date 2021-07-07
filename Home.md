@@ -7,7 +7,7 @@
 2. [Reference Mechanic Properties](#ReferenceMechanicProperties)
    - [Mechanic Properties](#MechanicProperties)
    - [Mechanic Lifetime](#MechanicLifetime)
-   - [Collision Shapes](#CollisionShape)
+   - [Collision Shape](#CollisionShape)
 
 
 
