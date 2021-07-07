@@ -3,8 +3,8 @@
 > **NOTE 2:** *This documentation is still a WIP, with many parts not complete. In addition, because the simulator is still in development, parts of the documentation may change as more features get added.*
 
 ### Table of Contents  
-- [Mechanic File Structure](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-file-structure)  
-- [Reference Mechanic Properties](https://github.com/xiv-stats/xiv-sim-documentation/wiki#reference-mechanic-properties)
+1. [Mechanic File Structure](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-file-structure)  
+2. [Reference Mechanic Properties](https://github.com/xiv-stats/xiv-sim-documentation/wiki#reference-mechanic-properties)
    - [Mechanic Properties](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-properties)
    - [Mechanic Lifetime](https://github.com/xiv-stats/xiv-sim-documentation/wiki#mechanic-lifetime)
    - [Collision Shape](https://github.com/xiv-stats/xiv-sim-documentation/wiki#collision-shape)
